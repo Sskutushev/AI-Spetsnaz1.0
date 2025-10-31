@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import Modal from '../common/Modal';
-import { solutionsData } from '../../lib/solutionsData';
 
 // Определим интерфейс локально
 interface SolutionData {

@@ -21,24 +21,9 @@ interface SolutionData {
   benefits: string[];
 }
 
-// Компонент для обработки якорных ссылок
-function ScrollToAnchor() {
-  const location = useLocation();
 
-  useEffect(() => {
-    if (location.hash) {
-      // Небольшая задержка, чтобы дать время для перехода на главную страницу
-      setTimeout(() => {
-        const element = document.getElementById(location.hash.replace('#', ''));
-        if (element) {
-          element.scrollIntoView({ behavior: 'smooth' });
-        }
-      }, 10);
-    }
-  }, [location]);
 
-  return null;
-}
+
 
 const SolutionsPage: React.FC = () => {
   const [selectedSolution, setSelectedSolution] = useState<SolutionData | null>(null);
