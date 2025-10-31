@@ -1,13 +1,31 @@
 {
   "name": "ai-spetsnaz-landing",
+  "version": "1.0.0",
+  "description": "Modern responsive landing page for AI-Spetsnaz - AI solutions for heavy industry",
+  "keywords": [
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "framer-motion",
+    "landing-page",
+    "ai",
+    "business"
+  ],
+  "homepage": "https://github.com/Sskutushev/AI-Spetsnaz#readme",
+  "bugs": {
+    "url": "https://github.com/Sskutushev/AI-Spetsnaz/issues"
+  },
+  "license": "MIT",
+  "author": "AI-Spetsnaz Team",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "autoprefixer": "^10.4.21",
