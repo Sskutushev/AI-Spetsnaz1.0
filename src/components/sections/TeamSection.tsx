@@ -128,42 +128,26 @@ const TeamSection: React.FC = () => {
             <h3 className="text-2xl font-bold text-center mb-6">Наша команда</h3>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-[25px]">
               <div className="text-center">
-                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2">
-                  <img 
-                    src="/images/Архитектор.jpg" 
-                    alt="Архитектор" 
-                    className="w-full h-full object-cover"
-                  />
+                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2 bg-gray-200 flex items-center justify-center">
+                  <span className="text-gray-500">👤</span>
                 </div>
                 <div className="text-sm">Архитектор</div>
               </div>
               <div className="text-center">
-                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2">
-                  <img 
-                    src="/images/Тимлид.jpg" 
-                    alt="Сеньор 1" 
-                    className="w-full h-full object-cover"
-                  />
+                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2 bg-gray-200 flex items-center justify-center">
+                  <span className="text-gray-500">👤</span>
                 </div>
                 <div className="text-sm">Сеньор</div>
               </div>
               <div className="text-center">
-                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2">
-                  <img 
-                    src="/images/тимлид2.jpg" 
-                    alt="Сеньор 2" 
-                    className="w-full h-full object-cover"
-                  />
+                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2 bg-gray-200 flex items-center justify-center">
+                  <span className="text-gray-500">👤</span>
                 </div>
                 <div className="text-sm">Сеньор</div>
               </div>
               <div className="text-center">
-                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2">
-                  <img 
-                    src="/images/тимлид3.jpg" 
-                    alt="Сеньор 3" 
-                    className="w-full h-full object-cover"
-                  />
+                <div className="w-16 h-16 rounded-full overflow-hidden mx-auto mb-2 bg-gray-200 flex items-center justify-center">
+                  <span className="text-gray-500">👤</span>
                 </div>
                 <div className="text-sm">Сеньор</div>
               </div>

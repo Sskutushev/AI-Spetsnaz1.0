@@ -224,7 +224,6 @@ const CTASection: React.FC = () => {
             size="lg" 
             className="bg-white/20 backdrop-blur-sm text-white border-white/30 hover:bg-white/30"
             glow={true}
-            onClick={() => window.open('https://t.me/valery_worl', '_blank')}
           >
             <MessageCircle className="mr-2" />
             Написать в Telegram
